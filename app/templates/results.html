@@ -1,0 +1,24 @@
+<html>
+<body>
+    <h2>Prediction Results</h2>
+
+    <p><b>Preprocess Time:</b> {{ preprocess_time }}</p>
+    <p><b>Inference Time:</b> {{ inference_time }}</p>
+
+    <h3>Probabilities</h3>
+    <table border="1">
+        {% for label, value in probs.items() %}
+        <tr>
+            <td>{{ label }}</td>
+            <td>{{ "%.4f"|format(value) }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h3>Original Image</h3>
+    <img src="/{{ original }}" width="350">
+
+    <h3>Heatmap</h3>
+    <img src="/{{ heatmap }}" width="350">
+</body>
+</html>

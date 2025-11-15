@@ -1,0 +1,9 @@
+flask
+torch
+torchvision
+pydicom
+numpy
+pillow
+opencv-python
+matplotlib
+torchxrayvision

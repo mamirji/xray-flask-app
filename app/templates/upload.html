@@ -1,0 +1,13 @@
+<html>
+<body>
+    <h2>Chest X-Ray Classifier</h2>
+
+    <form action="/predict" method="post" enctype="multipart/form-data">
+        <label>Select X-ray (JPG, PNG, or DICOM):</label><br><br>
+        <input type="file" name="file" required>
+        <br><br>
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>
+
