@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large binaries (Torch, cv2, etc)
+*.pyd
+*.dll
+*.so
+
+# Uploaded files
+app/static_uploads/
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
